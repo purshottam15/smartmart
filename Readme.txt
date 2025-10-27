@@ -1,57 +1,70 @@
-SmartMart NIT
 
-SmartMart NIT is a MERN stack web app made to digitize our campus DMart.
-Students can order items online and pick them up easily from the store.
-Admins can manage all products and orders from a single dashboard.
+# 🛒 SmartMart NIT  
 
- Tech Stack----------
+> **A MERN Stack Web App to Digitize Campus Shopping at NIT!**  
+SmartMart NIT brings your campus DMart online. Students can browse, order, and pick up items seamlessly. Admins get a powerful dashboard to manage everything from products to orders — all in one place.  
 
-Frontend: React.js, Tailwind CSS, Axios
+---
 
-Backend: Node.js, Express.js, MongoDB, Mongoose
+## 🚀 Tech Stack  
 
-Authentication: JWT & bcrypt
+| Layer | Technologies Used |
+|-------|--------------------|
+| **Frontend** | React.js ⚛️ · Tailwind CSS 🎨 · Axios 🌐 |
+| **Backend** | Node.js 🟩 · Express.js 🚀 · MongoDB 🍃 · Mongoose 🧩 |
+| **Authentication** | JWT 🔐 · bcrypt 🔑 |
 
+---
 
+## 📹 Project Demo  
 
+🎥 **Watch the demo video here:**  
+👉 [SmartMart NIT - Google Drive Link](https://drive.google.com/drive/folders/1BqaRKyRQ3Y5YkIFJuxFMg99m1eWbOh9c?usp=drive_link)
 
- Features------
+---
 
-1. Users
+## ✨ Features  
 
-Register and login securely
+### 👨‍🎓 Users
+- 🔐 **Register & Login Securely** using JWT + bcrypt  
+- 🛍️ **Browse Products** by category  
+- 🧺 **Add to Cart** and update item quantities easily  
+- 📦 **Place Orders** & track your **Order History**
 
-Browse products by category
+### 🧑‍💼 Admins
+- ➕ **Add**, ✏️ **Update**, and ❌ **Delete Products**  
+- 🗂️ Manage **Categories** and **Orders** efficiently  
+- 🧾 View all customer orders from a unified dashboard  
 
-Add to cart and update quantity
+---
 
-Place orders and view order history
-
-2. Admins
-
-Add / update / delete products
-
-Manage categories and SmartMart NIT
-
-
-Run Instructions---------
-
-1.Open terminal in project folder
-
-2.Install dependencies
+## ⚙️ Run Instructions  
 
 cd backend && npm install
 cd ../frontend && npm install
 cd ..
-
-
-Start both frontend & backend together
-
 npm start
 
 
-Backend runs on localhost:3000
-Frontend runs on localhost:5173
+folder Structure----
+
+SmartMart/
+├── backend/
+│   ├── models/
+│   ├── routes/
+│   ├── controllers/
+│   ├── server.js
+│   └── .env  (contains DB_URI, JWT_SECRET, etc.)
+│
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   └── services/
+│   ├── public/
+│   └── vite.config.js
+│
+└── README.md
 
 
 
